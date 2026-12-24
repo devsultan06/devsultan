@@ -60,40 +60,51 @@ export const HeroSection = () => {
             </div>
           </div>
 
-          <p className="text-base text-zinc-300 leading-relaxed mb-8 break-words">
-            I engineer digital products with a focus on{" "}
-            <span className="text-white">
-              thoughtful architecture, seamless experiences, and software
-              quality
-            </span>
-            . Working across the frontend and backend, I turn complex
-            requirements into functional, scalable applications using{" "}
-            <span className="text-white">
-              React, Next.js, TypeScript, Node.js, Express.js, and NestJS
-            </span>
-            . My approach to engineering goes beyond implementation, with a
-            growing focus on{" "}
-            <span className="text-white">
-              Quality Assurance and software testing 
-            </span>
-             to ensure the products I build are not only functional but reliable,
-            resilient, and built to meet real-world expectations. I also write
-            about{" "}
-            <span className="text-white">
-              FinTech, payments infrastructure, and the technology shaping
-              financial services
-            </span>{" "}
-            on my{" "}
-            <a
-              href="https://www.linkedin.com/in/sultan-abanikannda-2195a23a3"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-white underline"
-            >
-              LinkedIn page
-            </a>
-            .
-          </p>
+          <div className="space-y-4 text-base text-zinc-300 leading-relaxed mb-8">
+            <p>
+              I engineer digital products with a focus on{" "}
+              <span className="text-white">
+                thoughtful architecture, seamless experiences, and software
+                quality
+              </span>
+              . Working across the frontend and backend, I turn complex
+              requirements into functional, scalable applications using{" "}
+              <span className="text-white">
+                React, Next.js, TypeScript, Node.js, Express.js, and NestJS
+              </span>
+              .
+            </p>
+            <p>
+              My approach to engineering goes beyond implementation, with a
+              growing focus on{" "}
+              <span className="text-white">
+                Quality Assurance and software testing
+              </span>{" "}
+              to ensure the products I build are not only functional but
+              reliable, resilient, and built to meet real-world expectations.
+            </p>
+            <p>
+              I also write about{" "}
+              <span className="text-white">
+                FinTech, payments infrastructure, and the technology shaping
+                financial services
+              </span>{" "}
+              on my{" "}
+              <a
+                href="https://www.linkedin.com/in/sultan-abanikannda-2195a23a3"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-white underline"
+              >
+                LinkedIn page
+              </a>
+              .
+            </p>
+            <p>
+              Currently open to freelance projects, software engineering roles
+              and collaborations. Let’s build something reliable.
+            </p>
+          </div>
 
           {/* social links start */}
           {BaseTemplate.features.SOCIALS_SECTION && (
