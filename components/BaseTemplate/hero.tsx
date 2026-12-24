@@ -74,9 +74,9 @@ export const HeroSection = () => {
             . My approach to engineering goes beyond implementation, with a
             growing focus on{" "}
             <span className="text-white">
-              Quality Assurance and software testing
+              Quality Assurance and software testing 
             </span>
-            to ensure the products I build are not only functional but reliable,
+             to ensure the products I build are not only functional but reliable,
             resilient, and built to meet real-world expectations. I also write
             about{" "}
             <span className="text-white">
