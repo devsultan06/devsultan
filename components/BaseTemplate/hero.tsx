@@ -44,7 +44,7 @@ export const HeroSection = () => {
               <BlurFade delay={0.0001 * 2} inView={true}>
                 <div className="space-y-2 mb-6">
                   <p className="text-base text-zinc-300 flex items-center gap-2">
-                    <span>📍</span> {BaseTemplate.location}
+                    <span>✳</span> {BaseTemplate.location}{" "}
                   </p>
                   <p className="text-base text-zinc-300 flex items-start gap-2 ">
                     <span>💻</span>
