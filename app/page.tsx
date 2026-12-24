@@ -11,6 +11,8 @@ import { ProjectShowcase } from "@/components/BaseTemplate/showcase";
 export default function Home() {
 
   return (<BaseTemplateLayout banner={<ProjectShowcase />}>
+
+    
     <HeroSection />
     <WorkExperienceSection />
     <ProjectsSection />
