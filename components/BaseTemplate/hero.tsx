@@ -70,7 +70,8 @@ export const HeroSection = () => {
               . Working across the frontend and backend, I turn complex
               requirements into functional, scalable applications using{" "}
               <span className="text-white">
-                React, Next.js, TypeScript, Node.js, Express.js, and NestJS
+                React, React Native, Next.js, TypeScript, Node.js, Express.js,
+                and NestJS
               </span>
               .
             </p>
