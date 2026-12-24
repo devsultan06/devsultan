@@ -64,6 +64,15 @@ const config: Config = {
           DEFAULT: '#64ffda',
         },
       },
+      keyframes: {
+        marquee: {
+          from: { transform: "translateX(0)" },
+          to: { transform: "translateX(calc(-100% - var(--gap)))" },
+        },
+      },
+      animation: {
+        marquee: "marquee var(--duration) linear infinite",
+      },
       lineHeight: {
         relaxed: '1.5',
       },

@@ -7,9 +7,10 @@ import { ProjectsSection } from "@/components/BaseTemplate/projects";
 import ConnectSection from "@/components/BaseTemplate/connect";
 import { BaseFooter } from "@/components/BaseTemplate/footer";
 import { TechStackSection } from "@/components/BaseTemplate/stack";
+import { ProjectShowcase } from "@/components/BaseTemplate/showcase";
 export default function Home() {
 
-  return (<BaseTemplateLayout>
+  return (<BaseTemplateLayout banner={<ProjectShowcase />}>
     <HeroSection />
     <WorkExperienceSection />
     <ProjectsSection />
