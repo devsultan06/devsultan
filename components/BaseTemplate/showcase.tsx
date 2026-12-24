@@ -20,7 +20,7 @@ export const ProjectShowcase = () => {
             target="_blank"
             rel="noopener noreferrer"
             title={project.title}
-            className="relative block h-40 md:h-64 aspect-video shrink-0 overflow-hidden rounded-lg border border-zinc-800 bg-zinc-800"
+            className="relative block h-40 md:h-64 aspect-video shrink-0 overflow-hidden "
           >
             <Image
               src={project.previewImage}
