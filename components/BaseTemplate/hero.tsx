@@ -50,7 +50,8 @@ export const HeroSection = () => {
                     <span>💻</span>
                     <div>
                       <span className="lol text-white px-1">
-                        Full-Stack & Smart Contract Developer | Exploring FinTech & Payments
+                        Software Engineer | Engineering Reliable Digital
+                        Experiences
                       </span>
                     </div>
                   </p>
@@ -60,30 +61,38 @@ export const HeroSection = () => {
           </div>
 
           <p className="text-base text-zinc-300 leading-relaxed mb-8 break-words">
-            I&apos;m a{" "}
-            <span className="lol text-white px-1">
-              Full-Stack & Smart Contract Developer
+            I engineer digital products with a focus on{" "}
+            <span className="text-white">
+              thoughtful architecture, seamless experiences, and software
+              quality
+            </span>
+            . Working across the frontend and backend, I turn complex
+            requirements into functional, scalable applications using{" "}
+            <span className="text-white">
+              React, Next.js, TypeScript, Node.js, Express.js, and NestJS
+            </span>
+            . My approach to engineering goes beyond implementation, with a
+            growing focus on{" "}
+            <span className="text-white">
+              Quality Assurance and software testing
+            </span>
+            to ensure the products I build are not only functional but reliable,
+            resilient, and built to meet real-world expectations. I also write
+            about{" "}
+            <span className="text-white">
+              FinTech, payments infrastructure, and the technology shaping
+              financial services
             </span>{" "}
-            currently working in <span className="text-white">FinTech</span> and experienced in building modern web, mobile, and decentralized
-            applications. Proficient in developing clean, responsive interfaces
-            with <span className="text-white">React, Next.js</span> and
-            designing scalable backend architectures with{" "}
-            <span className="text-white">Node.js</span> and{" "}
-            <span className="text-white">NestJS</span>. I also specialize in
-            architecting secure, optimized smart contracts using{" "}
-            <span className="text-white">Rust</span> and{" "}
-            <span className="text-white">Anchor</span>—building high-performance 
-            applications on <span className="text-white">Solana</span> while 
-            bridging the gap between traditional systems and the blockchain with 
-            a focus on security and scalability. I also write about FinTech on my{" "}
-            <a 
-              href="https://www.linkedin.com/in/sultan-abanikannda-2195a23a3" 
-              target="_blank" 
-              rel="noopener noreferrer" 
+            on my{" "}
+            <a
+              href="https://www.linkedin.com/in/sultan-abanikannda-2195a23a3"
+              target="_blank"
+              rel="noopener noreferrer"
               className="text-white underline"
             >
               LinkedIn page
-            </a>.
+            </a>
+            .
           </p>
 
           {/* social links start */}
