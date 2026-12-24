@@ -14,7 +14,7 @@ export default function Home() {
     <HeroSection />
     <WorkExperienceSection />
     <ProjectsSection />
-        <SkillsSection />
+        {/* <SkillsSection /> */}
 
     <TechStackSection/>
     <ConnectSection />

@@ -53,18 +53,6 @@ export default function ConnectSection() {
 
   return (
     <>
-      <section className="container mx-auto px-4 mb-16 ">
-        <h2 className="text-2xl font-bold mb-4">Collaborators I Build With</h2>
-        <p className="text-sm text-zinc-400 mb-6">
-          Designers, developers, and dreamers who help bring big ideas to life
-          I&apos;ve been fortunate to build alongside brilliant minds who
-          challenge and inspire me every step of the way.
-        </p>
-
-        <div className="flex flex-row items-center justify-center mb-10 w-full">
-          <AnimatedTooltip items={people} />
-        </div>
-      </section>
 
       <section className="container mx-auto px-4 mb-16">
         <h2 className="text-2xl font-bold mb-4">How I Build</h2>
