@@ -11,7 +11,7 @@ export const ProjectShowcase = () => {
       <Marquee
         pauseOnHover
         repeat={2}
-        className="p-0 py-3 [--duration:140s] [--gap:0.75rem] motion-reduce:overflow-x-auto motion-reduce:[&>div]:animate-none motion-reduce:[&>div:nth-child(2)]:hidden"
+        className="p-0 py-1 [--duration:140s] [--gap:0.25rem] motion-reduce:overflow-x-auto motion-reduce:[&>div]:animate-none motion-reduce:[&>div:nth-child(2)]:hidden"
       >
         {UserProjectsData2.map((project, index) => (
           <a
