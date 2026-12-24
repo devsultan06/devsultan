@@ -102,7 +102,7 @@ export const HeroSection = () => {
               .
             </p>
             <p>
-              Currently open to freelance projects, software engineering roles
+              Currently open to freelance projects, qa engineering roles
               and collaborations. Let’s build something reliable.
             </p>
           </div>
