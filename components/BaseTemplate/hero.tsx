@@ -6,7 +6,7 @@ import { BlurFade } from "../magicui/blur-fade";
 export const HeroSection = () => {
   return (
     <header className="container mx-auto px-4 py-8">
-      <nav className="flex gap-3 items-center mb-16">
+      {/* <nav className="flex gap-3 items-center mb-16">
         <Link
           href="/"
           className="text-base hover:text-zinc-400 flex items-center gap-1 group"
@@ -30,7 +30,7 @@ export const HeroSection = () => {
             ↗
           </span>
         </Link>
-      </nav>
+      </nav> */}
 
       <div className="flex justify-between items-start">
         <div>
