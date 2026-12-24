@@ -34,7 +34,7 @@ export const HeroSection = () => {
 
       <div className="flex justify-between items-start">
         <div>
-          <div className="flex justify-between gap-4 mb-5">
+          <div className="flex justify-between mt-3 gap-4 mb-5">
             <div>
               <BlurFade delay={0.0001} inView={true}>
                 <h1 className="text-2xl font-medium mb-4">
