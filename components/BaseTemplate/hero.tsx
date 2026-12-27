@@ -50,9 +50,9 @@ export const HeroSection = () => {
                     <span>💻</span>
                     <div>
                       <span className="lol text-white px-1">
-                        Software Engineer | Engineering Reliable Digital
-                        Experiences
-                      </span>
+                        software engineer | engineering reliable digital
+                        experiences
+                      </pan>
                     </div>
                   </p>
                 </div>
@@ -62,32 +62,32 @@ export const HeroSection = () => {
 
           <div className="space-y-4 text-base text-zinc-300 leading-relaxed mb-8">
             <p>
-              I engineer digital products with a focus on{" "}
+             i engineer digital products with a focus on{" "}
               <span className="text-white">
                 thoughtful architecture, seamless experiences, and software
                 quality
               </span>
-              . Working across the frontend and backend, I turn complex
+              . working across the frontend and backend, i turn complex
               requirements into functional, scalable applications using{" "}
               <span className="text-white">
-                React, React Native, Next.js, TypeScript, Node.js, Express.js,
-                and NestJS
+                react, react native, next.js, typeScript, node.js, express.js,
+                and nestJS
               </span>
               .
             </p>
             <p>
-              My approach to engineering goes beyond implementation, with a
+              my approach to engineering goes beyond implementation, with a
               growing focus on{" "}
               <span className="text-white">
-                Quality Assurance and software testing
+                quality Assurance and software testing
               </span>{" "}
-              to ensure the products I build are not only functional but
+              to ensure the products i build are not only functional but
               reliable, resilient, and built to meet real-world expectations.
             </p>
             <p>
-              I also write about{" "}
+              i also write about{" "}
               <span className="text-white">
-                FinTech, payments infrastructure, and the technology shaping
+                finTech, payments infrastructure, and the technology shaping
                 financial services
               </span>{" "}
               on my{" "}
@@ -97,13 +97,13 @@ export const HeroSection = () => {
                 rel="noopener noreferrer"
                 className="text-white underline"
               >
-                LinkedIn page
+              linkedIn page
               </a>
               .
             </p>
             <p>
-              Currently open to freelance projects, qa engineering roles
-              and collaborations. Let’s build something reliable.
+              currently open to freelance projects, qa engineering roles
+              and collaborations. let’s build something reliable.
             </p>
           </div>
 
