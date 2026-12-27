@@ -106,7 +106,7 @@ export const UserProjectsData: Project[] = [
       "A bold, modern photography portfolio website designed for Damien Braun, showcasing his stunning photographic work across various categories like fashion, product, commercial, and wedding photography. The site features a sleek dark theme, a high-contrast layout, and a modular image grid that emphasizes visual storytelling.",
     url: "https://photographer06.vercel.app/",
     previewImage: "/images/pro2.png",
-  
+  }
 
   // {
   //   title: "Cookie Consent UI",
