@@ -11,7 +11,7 @@ export interface IWorkExperience {
 export const UserWorkExperienceData: IWorkExperience[] = [
   {
     company: "Blinqpay",
-    position: "Frontend Engineer",
+    position: "Frontend engineer",
     companyUrl: "https://blinqpay.com",
     period: "june 2026 – present",
     shortDescription:
@@ -24,7 +24,7 @@ export const UserWorkExperienceData: IWorkExperience[] = [
   },
   {
     company: "Korvix Event",
-    position: "Full-Stack Lead Engineer",
+    position: "Full-Stack lead engineer",
     period: "january 2026 – june 2026",
     responsibilities: [
       "engineered an event ticketing platform with real-time QR code validation and integrated Paystack payment processing with webhook handlers for ticket distribution.",
@@ -34,7 +34,7 @@ export const UserWorkExperienceData: IWorkExperience[] = [
   },
   {
     company: "Openhealth",
-    position: "Frontend Engineer (Internship)",
+    position: "Frontend engineer (internship)",
     companyUrl: "https://openhealthcoop.com",
     period: "april 2025 – june 2025",
     shortDescription:
@@ -48,8 +48,8 @@ export const UserWorkExperienceData: IWorkExperience[] = [
   },
 
   {
-    company: "Freelance, Onegrowth",
-    position: "Full-Stack Developer",
+    company: "Freelance, onegrowth",
+    position: "Full-Stack developer",
     companyUrl: "http://one-growth.com/",
     period: "february 2026 – march 2026",
     shortDescription:
