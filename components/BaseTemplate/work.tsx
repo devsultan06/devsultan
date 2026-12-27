@@ -6,7 +6,7 @@ export const WorkExperienceSection = () => {
 
   return (
     <section className="container mx-auto px-4 mb-16">
-      <h2 className="text-2xl font-bold mb-8">Work Experience</h2>
+      <h2 className="text-2xl font-bold mb-8">Work experience</h2>
       <div className="space-y-12">
         {UserWorkExperienceData.map((work) => (
           <div key={work.company}>
