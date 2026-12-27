@@ -59,14 +59,6 @@ export const UserProjectsData: Project[] = [
   },
 
   {
-    title: "FutureTech Blog",
-    role: "Full Stack Developer",
-    description:
-      "A modern tech blog built with Next.js and Supabase, featuring articles on tech trends, tools, and developer insights with seamless content publishing and user management.",
-    url: "https://blog06.vercel.app/",
-    previewImage: "/images/pro4.png",
-  },
-  {
     title: "Terminally AI",
     role: "Full Stack Engineer & Creator",
     description:
