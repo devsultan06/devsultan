@@ -9,11 +9,7 @@ export const UserSkillsData = [
     description: "Development of complex and scalable backend architecture.",
     projects_completed: "3+",
   },
-  {
-    name: "Smart Contract Development",
-    description: "Developing secure and optimized smart contracts using Rust and Anchor on Solana.",
-    projects_completed: "1+",
-  },
+  
   {
     name: "Blockchain Tooling",
     description: "Proficient in using Anchor and Solana CLI for testing, debugging, and deploying smart contracts.",
