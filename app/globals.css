@@ -109,3 +109,10 @@
 .animate-marquee-vertical {
   animation: marquee-vertical var(--duration) linear infinite;
 }
+h1::first-letter,
+h2::first-letter,
+h3::first-letter,
+p::first-letter {
+  text-transform: lowercase;
+}
+
