@@ -1,6 +1,6 @@
 export const UserInfoData = {
-  fullName: "Sultan",
-  location: 'Beyond "It Works."',
+  fullName: "sultan",
+  location: 'beyond "it works."',
 
   heroImage: {
     type: "url",
