@@ -27,7 +27,7 @@ export const HeroSection = () => {
                       <span className="lol text-white px-1">
                         software engineer | engineering reliable digital
                         experiences
-                      </pan>
+                      </span>
                     </div>
                   </p>
                 </div>
