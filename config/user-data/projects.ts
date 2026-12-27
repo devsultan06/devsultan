@@ -1,4 +1,4 @@
-export interface Project {
+ export interface Project {
   title: string;
   role: string;
   description: string;
@@ -76,28 +76,12 @@ export const UserProjectsData: Project[] = [
   },
 
   {
-    title: "YourBank",
-    role: "Full Stack Developer",
-    description:
-      "YourBank is a next-generation digital banking platform engineered for seamless financial management. We are redefining personal banking by combining secure authentication, real-time transaction tracking, and interactive financial insights into a unified, premium user experience.",
-    url: "https://yourbankdigital.vercel.app/",
-    previewImage: "/images/yourbank.png",
-  },
-  {
     title: "LingoPulse",
     role: "Full Stack Developer",
     description:
       "A real-time multilingual communication platform featuring an intelligent translation engine with dual-language views. It breaks language barriers across five major languages (EN, FR, ES, AR, HA) within a bold, synchronized Neubrutalist design system.",
     url: "https://lingopulse.vercel.app/",
     previewImage: "/images/lingo.png",
-  },
-  {
-    title: "Splitwise",
-    role: "Full Stack Developer",
-    description:
-      "Split- The - Cost is a web application that helps users track and divide shared expenses easily(e.g., for roommates, trips, or group outings).The app enables users to log expenses, specify participants, and calculate who owes what in a user - friendly way.",
-    url: "https://behance-builders.vercel.app/",
-    previewImage: "/images/pro3.png",
   },
   {
     title: "Agrohive",
@@ -122,15 +106,7 @@ export const UserProjectsData: Project[] = [
       "A bold, modern photography portfolio website designed for Damien Braun, showcasing his stunning photographic work across various categories like fashion, product, commercial, and wedding photography. The site features a sleek dark theme, a high-contrast layout, and a modular image grid that emphasizes visual storytelling.",
     url: "https://photographer06.vercel.app/",
     previewImage: "/images/pro2.png",
-  },
-  {
-    title: "Lanfriq",
-    role: "Lead Smart Contract Developer",
-    description:
-      "A premium real estate investment platform for African assets, enabling fractional property ownership through secure SPV structures and NFT-backed receipts, ensuring transparency, liquidity, and accessibility.",
-    url: "https://lanfriq6.vercel.app/",
-    previewImage: "/images/lan.png",
-  },
+  
 
   // {
   //   title: "Cookie Consent UI",
